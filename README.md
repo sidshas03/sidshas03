@@ -14,7 +14,6 @@ I build reliable systems around data, cloud infrastructure, and internal tooling
 - Cloud projects where reliability, visibility, and security matter
 
 ## Experience
-
 **NYU K12 STEM Education Center**  
 Data Analyst, GSET | Brooklyn, NY | Oct 2024 - Dec 2025
 
