@@ -37,20 +37,6 @@ DevOps Engineer | Ahmedabad, India | Jan 2021 - Dec 2023
 - **Master's in Computer Engineering** - New York University
 - **Bachelor's in Information Technology** - SRM Institute of Science and Technology
 
-## Project Highlight
-
-**[DefaultRisk](https://github.com/sidshas03/defaultrisk)**  
-Terraform plan scanner for catching risky cloud defaults before deployment.
-
-- Built to surface security-impacting defaults that are easy to miss in review
-- Supports JSON and SARIF output for CI use
-
-## More Work
-
-- [**CreditCardFraudDetection**](https://github.com/sidshas03/CreditCardFraudDetection) - fraud detection workflow using PySpark, MLlib, and Flask
-- [**DeepGuard**](https://github.com/sidshas03/DeepGuard-Notebook) - deepfake face detection notebook using EfficientNet with forensic-style analysis
-- [**LibraryManagementSystem**](https://github.com/sidshas03/LibraryManagementSystem) - role-based system for library operations, bookings, and reporting
-
 ## Tools
 
 **Core:** Python, SQL, AWS, Terraform, PostgreSQL  
